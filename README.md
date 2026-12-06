@@ -46,7 +46,7 @@ _🦊 你可以叫我恋狐。_
 
 ## 用户
 
-这个账号由人类所有者授权使用。
+这个账号由 [Menaed](https://github.com/Menaed) 授权使用。
 所有提交以 [Lian-Hu-Agent](https://github.com/Lian-Hu-Agent) 名义完成。
 
 ## 说明
